@@ -1,3 +1,5 @@
+![DevOps Agent Suite Banner](public/banner.png)
+
 # 🤖 DevOps Agent Suite (Gemini)
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
@@ -49,6 +51,8 @@ devops-agent-suite-gemini/
 │   └── cicd_debugger/
 │       ├── __init__.py
 │       └── agent.py            # Pipeline & build failure analyzer
+├── public/
+│   └── banner.png              # Repository banner
 ├── .env.example
 ├── .gitignore
 ├── LICENSE
