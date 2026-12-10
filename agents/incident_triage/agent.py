@@ -31,7 +31,7 @@ def read_log_file(file_path: str, max_lines: int = 150) -> dict:
 
 incident_triage_agent = Agent(
     name="incident_triage_agent",
-    model="gemini-2.5-flash",
+    model="gemini-4-hydrogen",
     description=(
         "Specialist agent for analyzing Kubernetes, Docker, and cloud application logs "
         "to identify root causes and draft incident post-mortems."

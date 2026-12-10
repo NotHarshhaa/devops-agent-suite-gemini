@@ -5,7 +5,7 @@ from agents.cicd_debugger.agent import cicd_debugger_agent
 
 root_agent = Agent(
     name="devops_orchestrator",
-    model="gemini-2.5-flash",
+    model="gemini-4-hydrogen",
     description="Central DevOps router that delegates cloud and infrastructure tasks to specialist agents.",
     instruction=(
         "You are the DevOps Agent Suite Orchestrator. "

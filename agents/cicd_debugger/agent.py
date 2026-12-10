@@ -33,7 +33,7 @@ def read_pipeline_file(file_path: str, max_lines: int = 200, from_end: bool = Tr
 
 cicd_debugger_agent = Agent(
     name="cicd_debugger_agent",
-    model="gemini-2.5-flash",
+    model="gemini-4-hydrogen",
     description=(
         "Specialist agent for analyzing failed CI/CD pipeline logs, GitHub Actions workflows, "
         "Dockerfiles, and build configs to output exact dependency or configuration fixes."

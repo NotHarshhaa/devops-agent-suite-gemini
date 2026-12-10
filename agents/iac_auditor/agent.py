@@ -61,7 +61,7 @@ def read_iac_file(file_path: str, max_lines: int = 300) -> dict:
 
 iac_auditor_agent = Agent(
     name="iac_auditor_agent",
-    model="gemini-2.5-flash",
+    model="gemini-4-hydrogen",
     description=(
         "Specialist agent for auditing Terraform and Infrastructure-as-Code files for "
         "security misconfigurations, IAM over-privileges, and FinOps cost anomalies."
